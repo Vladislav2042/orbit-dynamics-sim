@@ -1,5 +1,7 @@
 # Orbit Dynamics Simulator
 
+**English** | [Русский](README.ru.md)
+
 Spacecraft motion and orbit determination in Python — two independent projects kept in one toolkit:
 
 1. **LEO Earth-observation satellite simulator** — propagation of the full 6-DOF state vector with a
